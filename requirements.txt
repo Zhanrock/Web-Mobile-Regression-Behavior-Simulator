@@ -1,0 +1,9 @@
+# Core (no external dependencies for simulator mode)
+
+# Optional: for real browser automation
+# selenium>=4.18.0
+# playwright>=1.43.0
+
+# Optional: for async test execution
+# pytest-asyncio>=0.23.0
+# pytest>=8.0.0
