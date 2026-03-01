@@ -1,0 +1,77 @@
+{
+  "test_name": "User Login Flow",
+  "framework": "playwright",
+  "start_time": "2026-02-26T19:14:37.483534",
+  "end_time": "2026-02-26T19:14:37.484231",
+  "passed": true,
+  "step_results": [
+    {
+      "step_index": 0,
+      "action_type": "navigate",
+      "description": "Navigate to https://example-app.com/login",
+      "passed": true,
+      "error": null,
+      "duration_ms": 0.02
+    },
+    {
+      "step_index": 1,
+      "action_type": "assert_visible",
+      "description": "Assert that '#login-form' is visible",
+      "passed": true,
+      "error": null,
+      "duration_ms": 0.01
+    },
+    {
+      "step_index": 2,
+      "action_type": "fill",
+      "description": "Fill '#email' with 'testuser@example.com'",
+      "passed": true,
+      "error": null,
+      "duration_ms": 0.0
+    },
+    {
+      "step_index": 3,
+      "action_type": "fill",
+      "description": "Fill '#password' with 'SecurePass123!'",
+      "passed": true,
+      "error": null,
+      "duration_ms": 0.0
+    },
+    {
+      "step_index": 4,
+      "action_type": "click",
+      "description": "Click '#login-submit-btn'",
+      "passed": true,
+      "error": null,
+      "duration_ms": 0.0
+    },
+    {
+      "step_index": 5,
+      "action_type": "wait_for",
+      "description": "Wait for '#dashboard-welcome' to appear",
+      "passed": true,
+      "error": null,
+      "duration_ms": 0.01
+    },
+    {
+      "step_index": 6,
+      "action_type": "assert_visible",
+      "description": "Assert that '#dashboard-welcome' is visible",
+      "passed": true,
+      "error": null,
+      "duration_ms": 0.13
+    },
+    {
+      "step_index": 7,
+      "action_type": "screenshot",
+      "description": "Take a screenshot",
+      "passed": true,
+      "error": null,
+      "duration_ms": 0.01
+    }
+  ],
+  "defects": [],
+  "total_steps": 8,
+  "passed_steps": 8,
+  "failed_steps": 0
+}
